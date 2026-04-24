@@ -1,0 +1,9 @@
+3a.py Program: Check Even or Odd (if statement)
+# Program to check even or odd
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+    print("Even Number")
+
+Sample Output:
+Enter a number: 8
+Even Number

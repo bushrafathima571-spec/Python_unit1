@@ -1,0 +1,15 @@
+3g.py Program: Multiplication Table
+# Multiplication table
+
+num = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
+
+Output:
+Enter a number: 3
+3 x 1 = 3
+3 x 2 = 6
+3 x 3 = 9
+...
+3 x 10 = 30
